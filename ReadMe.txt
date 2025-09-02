@@ -1,0 +1,5 @@
+-ceguang-back（由于仪器连接所需要的库文件需要用32位JDK调用，故单独复制出一个项目用于连接仪器运行在windows虚拟机上）
+-ceguang-front（前端）
+-cloud-detection-platform-dev（后端：除去Cluster都是我负责的部分）
+-video-conferencing（视频会议前端）
+-video-conferencing-back（视频会议后端）

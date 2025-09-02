@@ -1,0 +1,1 @@
+const{createApp:r}=require("./services"),{creatRouter:t}=require("./router"),{middlewares:c}=require("./middlewares"),{createSocket:o}=require("./utils/socket");function n(){const e=r(c);t(e),o(e)}n();
